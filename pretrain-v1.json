@@ -1,0 +1,56 @@
+{
+  "id": "mqa-pretrain-v1",
+  "seed": 17,
+  "model": "mqa",
+  "pattern": "QQQQQQQQQQQQ",
+  "parameters": 10098944,
+  "precision": "float32",
+  "device": "mps",
+  "width": 256,
+  "head_dim": 64,
+  "kv_heads": 1,
+  "ffn": 1152,
+  "tied": true,
+  "vocab_size": 4096,
+  "special": {
+    "PAD": 0,
+    "BOS": 1,
+    "SEP": 2,
+    "EOS": 3
+  },
+  "block_size": 256,
+  "blocks": {
+    "tiny": 35,
+    "fine": 15
+  },
+  "validation_blocks": 391,
+  "updates": 15625,
+  "microbatch": 10,
+  "warmup": 782,
+  "peak": 0.0006,
+  "floor": 0.00006,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "eps": 1e-8,
+  "weight_decay": 0.1,
+  "clip": 1,
+  "log_every": 25,
+  "checkpoint_every": 250,
+  "validate_every": 500,
+  "milestones": [
+    50009600,
+    100006400,
+    200000000
+  ],
+  "pilot": {
+    "warmup": 10,
+    "measured": 50
+  },
+  "prompts": [
+    "Once upon a time, there was a little",
+    "The water cycle is",
+    "On Monday at 09:30,"
+  ]
+}

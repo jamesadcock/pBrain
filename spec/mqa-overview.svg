@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="title desc">
+<title id="title">pBrain · Multi-query attention</title>
+<desc id="desc">The selected decoder-only Transformer has twelve blocks. Each block uses two pre-normalized residual paths. In the first, four 64-dimensional query heads read a single shared key head and value head. The other path contains a 1,152-wide feed-forward network with GELU. The output head reuses the token embedding.</desc>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1600" height="960" rx="0" fill="#F6F8F8" stroke="none" stroke-width="1.6"/>
+<g id="heading">
+<rect x="54" y="43" width="11" height="41" rx="4" fill="#00685E" stroke="none" stroke-width="1.6"/>
+<rect x="71" y="31" width="11" height="53" rx="4" fill="#00685E" stroke="none" stroke-width="1.6"/>
+<rect x="88" y="52" width="11" height="32" rx="4" fill="#00685E" stroke="none" stroke-width="1.6"/>
+<text x="117" y="79" font-size="49" fill="#00685E" font-weight="700" text-anchor="start" letter-spacing="-1.8">pBrain</text>
+<path d="M294 38V85" fill="none" stroke="#C8D7DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322" y="79" font-size="49" fill="#122F42" font-weight="700" text-anchor="start" letter-spacing="-1.5">Multi-query attention</text>
+<text x="1546" y="55" font-size="25" fill="#122F42" font-weight="700" text-anchor="end" letter-spacing="0">10,098,944 parameters</text>
+<text x="1546" y="86" font-size="22" fill="#476173" font-weight="400" text-anchor="end" letter-spacing="0">Decoder-only Transformer</text>
+<text x="54" y="126" font-size="27" fill="#476173" font-weight="400" text-anchor="start" letter-spacing="0">Four query heads share one key head and one value head in each layer.</text>
+</g>
+<g id="token-flow">
+<rect x="54" y="165" width="188" height="99" rx="14" fill="#FFFFFF" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="148" y="206" font-size="24" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Input</text>
+<text x="148" y="238" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">Token IDs</text>
+<path d="M252 214H281m-7 -6l7 6 -7 6" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="291" y="165" width="215" height="99" rx="14" fill="#FFFFFF" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="398.5" y="206" font-size="24" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Embedding</text>
+<text x="398.5" y="238" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">4,096 × 256</text>
+<path d="M516 214H545m-7 -6l7 6 -7 6" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="555" y="165" width="280" height="99" rx="14" fill="#00685E" stroke="#00685E" stroke-width="1.6"/>
+<text x="695" y="206" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="0">12 decoder blocks</text>
+<text x="695" y="238" font-size="20" fill="#D6F4EA" font-weight="400" text-anchor="middle" letter-spacing="0">256 features per token</text>
+<path d="M845 214H874m-7 -6l7 6 -7 6" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="884" y="165" width="209" height="99" rx="14" fill="#FFFFFF" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="988.5" y="206" font-size="22" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Final RMSNorm</text>
+<text x="988.5" y="238" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">Width 256</text>
+<path d="M1103 214H1132m-7 -6l7 6 -7 6" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1142" y="165" width="221" height="99" rx="14" fill="#FFFFFF" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="1252.5" y="206" font-size="24" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Output head</text>
+<text x="1252.5" y="238" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">Tied to embedding</text>
+<path d="M1373 214H1402m-7 -6l7 6 -7 6" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1412" y="165" width="134" height="99" rx="14" fill="#FFFFFF" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="1479" y="206" font-size="21" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Next token</text>
+<text x="1479" y="238" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">Argmax</text>
+<path d="M695 265V282H290V302 M695 282H1056V302" fill="none" stroke="#00685E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="695" cy="282" r="4" fill="#00685E"/>
+</g>
+<g id="decoder-block">
+<rect x="54" y="302" width="472" height="550" rx="20" fill="#FFFFFF" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="84" y="349" font-size="30" fill="#122F42" font-weight="700" text-anchor="start" letter-spacing="-0.6">One decoder block</text>
+<text x="84" y="382" font-size="20" fill="#476173" font-weight="400" text-anchor="start" letter-spacing="0">Each layer has its own weights and cache.</text>
+<path d="M84 405H496" fill="none" stroke="#C8D7DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 429H455Q466 429 466 440V591Q466 602 455 602H293m7 -6l-7 6 7 6" fill="none" stroke="#00685E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 630H455Q466 630 466 641V793Q466 804 455 804H293m7 -6l-7 6 7 6" fill="none" stroke="#00685E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="270" cy="429" r="4.5" fill="#00685E"/>
+<path d="M270 433V450m-6 -7l6 7 6 -7" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="455" width="328" height="43" rx="9" fill="#F6F8F8" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="270" y="484" font-size="21" fill="#476173" font-weight="700" text-anchor="middle" letter-spacing="0">RMSNorm</text>
+<path d="M270 499V516m-6 -7l6 7 6 -7" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="270" cy="630" r="4.5" fill="#00685E"/>
+<path d="M270 634V651m-6 -7l6 7 6 -7" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="656" width="328" height="43" rx="9" fill="#F6F8F8" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="270" y="685" font-size="21" fill="#476173" font-weight="700" text-anchor="middle" letter-spacing="0">RMSNorm</text>
+<path d="M270 700V717m-6 -7l6 7 6 -7" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="521" width="328" height="43" rx="9" fill="#E2F4EE" stroke="#78BEAE" stroke-width="1.6"/>
+<text x="270" y="550" font-size="22" fill="#00685E" font-weight="700" text-anchor="middle" letter-spacing="0">Multi-query attention</text>
+<path d="M270 565V581m-6 -7l6 7 6 -7" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="270" cy="602" r="18" fill="#00685E"/>
+<circle cx="270" cy="602" r="15" fill="#FFFFFF"/>
+<path d="M263 602h14m-7 -7v14" fill="none" stroke="#00685E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 620V630" fill="none" stroke="#00685E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="722" width="328" height="47" rx="9" fill="#F6F8F8" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="270" y="753" font-size="18.5" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">FFN   256 → 1,152 → GELU → 256</text>
+<path d="M270 769V783m-6 -7l6 7 6 -7" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="270" cy="804" r="18" fill="#00685E"/>
+<circle cx="270" cy="804" r="15" fill="#FFFFFF"/>
+<path d="M263 804h14m-7 -7v14" fill="none" stroke="#00685E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 822V842m-6 -7l6 7 6 -7" fill="none" stroke="#00685E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="106" y="609" font-size="19" fill="#00685E" font-weight="700" text-anchor="start" letter-spacing="0">Residual add</text>
+<text x="106" y="811" font-size="19" fill="#00685E" font-weight="700" text-anchor="start" letter-spacing="0">Residual add</text>
+</g>
+<g id="shared-key-value-detail">
+<rect x="550" y="302" width="996" height="550" rx="20" fill="#FFFFFF" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="584" y="349" font-size="30" fill="#00685E" font-weight="700" text-anchor="start" letter-spacing="-0.6">Inside multi-query attention</text>
+<text x="1512" y="348" font-size="21" fill="#476173" font-weight="700" text-anchor="end" letter-spacing="0">QKV projection   256 → 384</text>
+<text x="584" y="382" font-size="20" fill="#476173" font-weight="400" text-anchor="start" letter-spacing="0">Rotary position embeddings apply to queries and keys. Values stay unchanged.</text>
+<path d="M584 405H1512" fill="none" stroke="#C8D7DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="584" y="425" width="928" height="65" rx="12" fill="#FFF0D9" stroke="#E5B478" stroke-width="1.6"/>
+<text x="610" y="465" font-size="25" fill="#9D460E" font-weight="700" text-anchor="start" letter-spacing="0">Shared KV cache</text>
+<path d="M851 441V474" fill="none" stroke="#DBA762" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1015" y="465" font-size="23" fill="#9D460E" font-weight="700" text-anchor="middle" letter-spacing="0">1 key × 64</text>
+<text x="1310" y="465" font-size="23" fill="#9D460E" font-weight="700" text-anchor="middle" letter-spacing="0">1 value × 64</text>
+<g id="attention-head-1">
+<rect x="584" y="516" width="140" height="59" rx="10" fill="#EEF0FF" stroke="#AFBAF0" stroke-width="1.6"/>
+<text x="654" y="553" font-size="23" fill="#3D4FA8" font-weight="700" text-anchor="middle" letter-spacing="0">Q1  ·  64</text>
+<path d="M654 576V606m-6 -7l6 7 6 -7" fill="none" stroke="#3D4FA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="760" cy="490" r="4.8" fill="#9D460E"/>
+<path d="M760 494V606m-6 -7l6 7 6 -7" fill="none" stroke="#9D460E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="584" y="612" width="214" height="81" rx="12" fill="#F6F8F8" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="691" y="646" font-size="21" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Causal attention</text>
+<text x="691" y="674" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">64 features</text>
+<path d="M691 694V722" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="691" cy="722" r="4" fill="#476173"/>
+</g>
+<g id="attention-head-2">
+<rect x="822" y="516" width="140" height="59" rx="10" fill="#EEF0FF" stroke="#AFBAF0" stroke-width="1.6"/>
+<text x="892" y="553" font-size="23" fill="#3D4FA8" font-weight="700" text-anchor="middle" letter-spacing="0">Q2  ·  64</text>
+<path d="M892 576V606m-6 -7l6 7 6 -7" fill="none" stroke="#3D4FA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="998" cy="490" r="4.8" fill="#9D460E"/>
+<path d="M998 494V606m-6 -7l6 7 6 -7" fill="none" stroke="#9D460E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="822" y="612" width="214" height="81" rx="12" fill="#F6F8F8" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="929" y="646" font-size="21" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Causal attention</text>
+<text x="929" y="674" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">64 features</text>
+<path d="M929 694V722" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="929" cy="722" r="4" fill="#476173"/>
+</g>
+<g id="attention-head-3">
+<rect x="1060" y="516" width="140" height="59" rx="10" fill="#EEF0FF" stroke="#AFBAF0" stroke-width="1.6"/>
+<text x="1130" y="553" font-size="23" fill="#3D4FA8" font-weight="700" text-anchor="middle" letter-spacing="0">Q3  ·  64</text>
+<path d="M1130 576V606m-6 -7l6 7 6 -7" fill="none" stroke="#3D4FA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1236" cy="490" r="4.8" fill="#9D460E"/>
+<path d="M1236 494V606m-6 -7l6 7 6 -7" fill="none" stroke="#9D460E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1060" y="612" width="214" height="81" rx="12" fill="#F6F8F8" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="1167" y="646" font-size="21" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Causal attention</text>
+<text x="1167" y="674" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">64 features</text>
+<path d="M1167 694V722" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1167" cy="722" r="4" fill="#476173"/>
+</g>
+<g id="attention-head-4">
+<rect x="1298" y="516" width="140" height="59" rx="10" fill="#EEF0FF" stroke="#AFBAF0" stroke-width="1.6"/>
+<text x="1368" y="553" font-size="23" fill="#3D4FA8" font-weight="700" text-anchor="middle" letter-spacing="0">Q4  ·  64</text>
+<path d="M1368 576V606m-6 -7l6 7 6 -7" fill="none" stroke="#3D4FA8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1474" cy="490" r="4.8" fill="#9D460E"/>
+<path d="M1474 494V606m-6 -7l6 7 6 -7" fill="none" stroke="#9D460E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1298" y="612" width="214" height="81" rx="12" fill="#F6F8F8" stroke="#C8D7DC" stroke-width="1.6"/>
+<text x="1405" y="646" font-size="21" fill="#122F42" font-weight="700" text-anchor="middle" letter-spacing="0">Causal attention</text>
+<text x="1405" y="674" font-size="20" fill="#476173" font-weight="400" text-anchor="middle" letter-spacing="0">64 features</text>
+<path d="M1405 694V722" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1405" cy="722" r="4" fill="#476173"/>
+</g>
+<path d="M691 722H1405" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1048 722V745m-6 -7l6 7 6 -7" fill="none" stroke="#476173" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="584" y="751" width="928" height="72" rx="12" fill="#E2F4EE" stroke="#78BEAE" stroke-width="1.6"/>
+<text x="1048" y="796" font-size="24" fill="#00685E" font-weight="700" text-anchor="middle" letter-spacing="0">Concatenate 4 × 64    →    Output projection 256 → 256</text>
+</g>
+<g id="cache-size">
+<rect x="54" y="878" width="1492" height="62" rx="13" fill="#122F42" stroke="none" stroke-width="1.6"/>
+<text x="81" y="917" font-size="23" fill="#9FE9D5" font-weight="700" text-anchor="start" letter-spacing="0">KV cache</text>
+<text x="226" y="917" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="start" letter-spacing="0">6 KiB per token across all 12 layers</text>
+<text x="692" y="917" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="start" letter-spacing="0">0.75 MiB at 128 tokens</text>
+<text x="1030" y="917" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="start" letter-spacing="0">12 MiB at 2,048 tokens</text>
+<text x="1516" y="917" font-size="20" fill="#CEE0E7" font-weight="400" text-anchor="end" letter-spacing="0">FP32  ·  Batch 1</text>
+</g>
+</g>
+</svg>

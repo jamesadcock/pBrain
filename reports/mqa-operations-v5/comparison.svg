@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="366" viewBox="0 0 1100 366" role="img" aria-labelledby="title desc">
+<title id="title">MQA results on 360 fresh requests</title>
+<desc id="desc">Three seeds per version. Exact match and calendar accuracy should rise. False calls should fall. The false-call chart uses a separate scale.</desc>
+<rect width="1100" height="366" rx="14" fill="#f5f8fa"/>
+<g font-family="Arial, sans-serif" fill="#153247">
+<text x="28" y="43" font-size="25" font-weight="bold">Calendar operations</text>
+<text x="28" y="70" font-size="15">360 fresh requests × 3 seeds per version</text>
+<circle cx="624" cy="54" r="6" fill="#869cad"/>
+<text x="637" y="59" font-size="15">v3 reference</text>
+<circle cx="774" cy="54" r="6" fill="#344e7a"/>
+<text x="787" y="59" font-size="15">v4 control</text>
+<circle cx="924" cy="54" r="6" fill="#087765"/>
+<text x="937" y="59" font-size="15">v5 candidate</text>
+<rect x="22" y="94" width="342" height="250" fill="white" rx="10"/>
+<text x="39" y="128" font-weight="bold" font-size="19">Exact responses</text>
+<text x="39" y="153" fill="#4f6571" font-size="14">All requests · 1,080 attempts</text>
+<text x="39" y="193" font-size="15">v3</text>
+<rect x="71" y="178" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="71" y="178" width="158.877" height="19" rx="3" fill="#869cad"/>
+<text x="347" y="193" font-size="15" text-anchor="end">80.65%</text>
+<text x="39" y="235" font-size="15">v4</text>
+<rect x="71" y="220" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="71" y="220" width="173.834" height="19" rx="3" fill="#344e7a"/>
+<text x="347" y="235" font-size="15" text-anchor="end">88.24%</text>
+<text x="39" y="277" font-size="15">v5</text>
+<rect x="71" y="262" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="71" y="262" width="182.043" height="19" rx="3" fill="#087765"/>
+<text x="347" y="277" font-size="15" text-anchor="end">92.41%</text>
+<text x="39" y="322" fill="#4f6571" font-size="14">Higher is better · Scale 0–100%</text>
+<rect x="379" y="94" width="342" height="250" fill="white" rx="10"/>
+<text x="396" y="128" font-weight="bold" font-size="19">Calendar creations</text>
+<text x="396" y="153" fill="#4f6571" font-size="14">Creation requests · 270 attempts</text>
+<text x="396" y="193" font-size="15">v3</text>
+<rect x="428" y="178" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="428" y="178" width="190.433" height="19" rx="3" fill="#869cad"/>
+<text x="704" y="193" font-size="15" text-anchor="end">96.67%</text>
+<text x="396" y="235" font-size="15">v4</text>
+<rect x="428" y="220" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="428" y="220" width="190.433" height="19" rx="3" fill="#344e7a"/>
+<text x="704" y="235" font-size="15" text-anchor="end">96.67%</text>
+<text x="396" y="277" font-size="15">v5</text>
+<rect x="428" y="262" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="428" y="262" width="191.163" height="19" rx="3" fill="#087765"/>
+<text x="704" y="277" font-size="15" text-anchor="end">97.04%</text>
+<text x="396" y="322" fill="#4f6571" font-size="14">Higher is better · Scale 0–100%</text>
+<rect x="736" y="94" width="342" height="250" fill="white" rx="10"/>
+<text x="753" y="128" font-weight="bold" font-size="19">False calls</text>
+<text x="753" y="153" fill="#4f6571" font-size="14">No-action requests · 540 attempts</text>
+<text x="753" y="193" font-size="15">v3</text>
+<rect x="785" y="178" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="785" y="178" width="161.735" height="19" rx="3" fill="#869cad"/>
+<text x="1061" y="193" font-size="15" text-anchor="end">24.63%</text>
+<text x="753" y="235" font-size="15">v4</text>
+<rect x="785" y="220" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="785" y="220" width="81.475" height="19" rx="3" fill="#344e7a"/>
+<text x="1061" y="235" font-size="15" text-anchor="end">12.41%</text>
+<text x="753" y="277" font-size="15">v5</text>
+<rect x="785" y="262" width="197" height="19" rx="3" fill="#edf1f4"/>
+<rect x="785" y="262" width="25.537" height="19" rx="3" fill="#087765"/>
+<text x="1061" y="277" font-size="15" text-anchor="end">3.89%</text>
+<text x="753" y="322" fill="#4f6571" font-size="14">Lower is better · Scale 0–30%</text>
+</g></svg>

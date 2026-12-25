@@ -1,0 +1,13 @@
+# 10 · Compare five measured runs and decide what to test next
+
+Work from the pBrain project root. Read `RUNBOOK.md`, the experiment configuration, both specifications and the current lab ledger if present. Verify the prerequisite evidence. Implement and run this stage. Record evidence and the next command in `LAB.md`.
+
+Implement `suite` and `compare`. A dry run must show dense first, four candidate runs, measured runs to reuse and any unresolved mismatch. A full invocation runs missing work sequentially, never in parallel on this Mac. Require a verified dense control first. Prove interruption and rerun skip matching completed work. Keep records immutable and write new report versions on protocol changes.
+
+Run `python -m pBrain compare --profile screen`. Audit every row against the receipt fields in the protocol. Fail on duplicate rows, mismatched evaluation IDs, different forced continuations, missing target labels, incompatible backend or dtype, unmatched schedule, divergent order, cross-profile aggregation or placeholder numbers. Track code versions without invalidating older work solely because another independent mixer was added. If shared training, evaluation or dense behaviour changed, rerun affected cases. Report unresolved failures as missing with explanation and no complete ranking.
+
+Write `reports/screen.md`, `reports/screen.csv` and raw JSON. Include an executive summary and a five-row table with unique parameters, model-only file MiB, peak request RSS, exact count/total, false calls, valid JSON, effective commands/s, CPU p50/p95 and total training duration. Include seed and device. Show context-specific prefill latency, decode speed, cache and peak process memory in separate tables or plots, including one vs two threads. Label analytical estimates and measurements independently. Keep similar units together. Give every measured claim a provenance path.
+
+Add a quality vs warm latency scatter plot labelled by architecture and a cache-by-context plot if plotting is available. Include text equivalents and list any dominated candidates. State whether the extra S blocks paid for their cost compared with `conv_mqa`, whether MQA reduced real memory vs dense, and which errors matter most. Use paired disagreements by example ID. Do not claim that one seed settles the result. Enforce the predeclared validation rule and flag low absolute quality even for the top model.
+
+**Exit when** a reviewer can reproduce the table from saved rows and see any gaps. The test split stays sealed. End `screen` mode here with the report link, validation leader if comparable, and measured time/storage estimate for 15 fresh confirmation runs. Do not launch further training in this mode.

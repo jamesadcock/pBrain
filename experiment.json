@@ -1,0 +1,36 @@
+{
+  "version": "commands-v1",
+  "vocab_size": 4096,
+  "width": 256,
+  "head_dim": 64,
+  "kernel_size": 4,
+  "ssm_inner": 512,
+  "ssm_state": 32,
+  "ssm_groups": 1,
+  "ffn": {"A": 960, "Q": 1152, "C": 960, "S": 672},
+  "models": [
+    {"id": "dense", "pattern": "AAAAAAAAAAAA"},
+    {"id": "mqa", "pattern": "QQQQQQQQQQQQ"},
+    {"id": "mamba2", "pattern": "SSSSSSSSSSSS"},
+    {"id": "conv_mqa", "pattern": "CCCQCCCQCCCQ"},
+    {"id": "hybrid", "pattern": "CSCQCSCQCSCQ"}
+  ],
+  "train": {
+    "seq_len": 128, "batch_examples": 64, "initial_microbatch": 8,
+    "max_lr": 0.0006, "min_lr": 0.00006, "warmup_fraction": 0.05,
+    "betas": [0.9, 0.95], "weight_decay": 0.1, "eps": 1e-8, "grad_clip": 1.0,
+    "loss": "target_tokens_and_eos", "precision": "float32",
+    "profiles": {
+      "screen": {"seeds": [17], "epochs": 1, "val_generate": 200},
+      "confirm": {"seeds": [17, 29, 43], "epochs": 3, "val_generate": 1000}
+    }
+  },
+  "benchmark": {
+    "context_lengths": [32, 128, 512, 2048],
+    "generated_tokens": 33,
+    "batch_size": 1,
+    "cpu_threads": [1, 2],
+    "warmups": 3, "screen_trials": 10, "confirm_trials": 30,
+    "cache_dtype": "float32"
+  }
+}

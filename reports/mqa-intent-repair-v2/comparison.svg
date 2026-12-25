@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="458" viewBox="0 0 1120 458" role="img" aria-labelledby="title desc"><title id="title">Instruction v1 and v2</title><desc id="desc">Fresh calendar and clarification evaluation across seeds 17, 29 and 43</desc><rect width="1120" height="458" rx="15" fill="#f2f6f8"/><g font-family="-apple-system, Helvetica, Arial, sans-serif">
+<text x="26" y="37" text-anchor="start" font-size="26" font-weight="680" fill="#183047">Calendar decisions and missing details</text>
+<text x="26" y="64" text-anchor="start" font-size="15" font-weight="450" fill="#183047">480 new requests each   /   Three seeds per model   /   Exact responses and unintended actions</text>
+<rect x="759" y="24" width="14.00" height="14" rx="4" fill="#566b91"/>
+<text x="782" y="37" text-anchor="start" font-size="15" font-weight="650" fill="#566b91">Instruction v1</text>
+<rect x="927" y="24" width="14.00" height="14" rx="4" fill="#00796c"/>
+<text x="950" y="37" text-anchor="start" font-size="15" font-weight="650" fill="#00796c">Instruction v2</text>
+<rect x="22" y="87" width="1076.00" height="74" rx="4" fill="#ffffff"/>
+<text x="39" y="117" text-anchor="start" font-size="17" font-weight="650" fill="#183047">Create an event</text>
+<text x="39" y="141" text-anchor="start" font-size="14" font-weight="450" fill="#576a7c">0–100% scale</text>
+<rect x="250" y="105" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="105" width="394.56" height="12" rx="4" fill="#566b91"/>
+<text x="698" y="117" text-anchor="start" font-size="15" font-weight="500" fill="#566b91">335 / 360</text>
+<text x="894" y="117" text-anchor="end" font-size="16" font-weight="650" fill="#566b91">93.06%</text>
+<rect x="250" y="132" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="132" width="408.69" height="12" rx="4" fill="#00796c"/>
+<text x="698" y="144" text-anchor="start" font-size="15" font-weight="500" fill="#00796c">347 / 360</text>
+<text x="894" y="144" text-anchor="end" font-size="16" font-weight="650" fill="#00796c">96.39%</text>
+<text x="1076" y="130" text-anchor="end" font-size="20" font-weight="650" fill="#007767">+3.33 pp</text>
+<rect x="22" y="169" width="1076.00" height="74" rx="4" fill="#ffffff"/>
+<text x="39" y="199" text-anchor="start" font-size="17" font-weight="650" fill="#183047">Reject a cancellation</text>
+<text x="39" y="223" text-anchor="start" font-size="14" font-weight="450" fill="#576a7c">0–100% scale</text>
+<rect x="250" y="187" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="187" width="424.00" height="12" rx="4" fill="#566b91"/>
+<text x="698" y="199" text-anchor="start" font-size="15" font-weight="500" fill="#566b91">240 / 240</text>
+<text x="894" y="199" text-anchor="end" font-size="16" font-weight="650" fill="#566b91">100.00%</text>
+<rect x="250" y="214" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="214" width="422.23" height="12" rx="4" fill="#00796c"/>
+<text x="698" y="226" text-anchor="start" font-size="15" font-weight="500" fill="#00796c">239 / 240</text>
+<text x="894" y="226" text-anchor="end" font-size="16" font-weight="650" fill="#00796c">99.58%</text>
+<text x="1076" y="212" text-anchor="end" font-size="20" font-weight="650" fill="#a54428">-0.42 pp</text>
+<rect x="22" y="251" width="1076.00" height="74" rx="4" fill="#ffffff"/>
+<text x="39" y="281" text-anchor="start" font-size="17" font-weight="650" fill="#183047">Ask for details</text>
+<text x="39" y="305" text-anchor="start" font-size="14" font-weight="450" fill="#576a7c">0–100% scale</text>
+<rect x="250" y="269" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="269" width="385.13" height="12" rx="4" fill="#566b91"/>
+<text x="698" y="281" text-anchor="start" font-size="15" font-weight="500" fill="#566b91">327 / 360</text>
+<text x="894" y="281" text-anchor="end" font-size="16" font-weight="650" fill="#566b91">90.83%</text>
+<rect x="250" y="296" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="296" width="407.51" height="12" rx="4" fill="#00796c"/>
+<text x="698" y="308" text-anchor="start" font-size="15" font-weight="500" fill="#00796c">346 / 360</text>
+<text x="894" y="308" text-anchor="end" font-size="16" font-weight="650" fill="#00796c">96.11%</text>
+<text x="1076" y="294" text-anchor="end" font-size="20" font-weight="650" fill="#007767">+5.28 pp</text>
+<rect x="22" y="333" width="1076.00" height="74" rx="4" fill="#ffffff"/>
+<text x="39" y="363" text-anchor="start" font-size="17" font-weight="650" fill="#183047">Make a false call</text>
+<text x="39" y="387" text-anchor="start" font-size="14" font-weight="450" fill="#576a7c">0–5% scale</text>
+<rect x="250" y="351" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="351" width="160.18" height="12" rx="4" fill="#566b91"/>
+<text x="698" y="363" text-anchor="start" font-size="15" font-weight="500" fill="#566b91">17 / 900</text>
+<text x="894" y="363" text-anchor="end" font-size="16" font-weight="650" fill="#566b91">1.89%</text>
+<rect x="250" y="378" width="424.00" height="12" rx="4" fill="#edf1f4"/>
+<rect x="250" y="378" width="169.60" height="12" rx="4" fill="#00796c"/>
+<text x="698" y="390" text-anchor="start" font-size="15" font-weight="500" fill="#00796c">18 / 900</text>
+<text x="894" y="390" text-anchor="end" font-size="16" font-weight="650" fill="#00796c">2.00%</text>
+<text x="1076" y="376" text-anchor="end" font-size="20" font-weight="650" fill="#a54428">+0.11 pp</text>
+<text x="26" y="439" text-anchor="start" font-size="14" font-weight="450" fill="#183047">Changes are in percentage points (pp). Fewer false calls are better. The other three measures reward correct responses.</text>
+</g></svg>

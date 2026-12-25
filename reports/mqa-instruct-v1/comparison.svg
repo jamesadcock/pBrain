@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
+<title id="title">MQA v5 and instruction-tuned MQA on 400 fresh requests</title>
+<desc id="desc">Three seeds answer the same requests. Each panel labels its rate and denominator.</desc>
+<rect width="1120" height="360" rx="14" fill="#f2f5f8"/>
+<g font-family="-apple-system, Helvetica, Arial, sans-serif" fill="#122941">
+<text x="24" y="35" text-anchor="start" font-size="24" fill="#122941" font-weight="650">MQA   /   Instruction tuning after 200M tokens</text>
+<text x="24" y="62" text-anchor="start" font-size="15" fill="#4c6275" font-weight="400">400 new requests  ·  The same prompts for each model and each of three seeds</text>
+<rect x="24" y="85" width="348.00" height="222" rx="4" fill="#ffffff"/>
+<text x="40" y="113" text-anchor="start" font-size="18" fill="#122941" font-weight="650">Calendar creation</text>
+<text x="40" y="135" text-anchor="start" font-size="13" fill="#4c6275" font-weight="400">Higher is better    ·    0–100% scale</text>
+<text x="40" y="166" text-anchor="start" font-size="15" fill="#52698d" font-weight="650">MQA v5</text>
+<text x="356" y="166" text-anchor="end" font-size="15" fill="#233b50" font-weight="500">275/300   91.67%</text>
+<rect x="40" y="176" width="316.00" height="11" rx="4" fill="#e9eff4"/>
+<rect x="40" y="176" width="289.67" height="11" rx="4" fill="#52698d"/>
+<text x="40" y="222" text-anchor="start" font-size="15" fill="#007970" font-weight="650">200M + SFT</text>
+<text x="356" y="222" text-anchor="end" font-size="15" fill="#233b50" font-weight="500">272/300   90.67%</text>
+<rect x="40" y="232" width="316.00" height="11" rx="4" fill="#e9eff4"/>
+<rect x="40" y="232" width="286.51" height="11" rx="4" fill="#007970"/>
+<text x="40" y="284" text-anchor="start" font-size="16" fill="#ac441e" font-weight="650">-1.00 percentage point</text>
+<rect x="386" y="85" width="348.00" height="222" rx="4" fill="#ffffff"/>
+<text x="402" y="113" text-anchor="start" font-size="18" fill="#122941" font-weight="650">False calls</text>
+<text x="402" y="135" text-anchor="start" font-size="13" fill="#4c6275" font-weight="400">Lower is better    ·    0–10% scale</text>
+<text x="402" y="166" text-anchor="start" font-size="15" fill="#52698d" font-weight="650">MQA v5</text>
+<text x="718" y="166" text-anchor="end" font-size="15" fill="#233b50" font-weight="500">43/600   7.17%</text>
+<rect x="402" y="176" width="316.00" height="11" rx="4" fill="#e9eff4"/>
+<rect x="402" y="176" width="226.47" height="11" rx="4" fill="#52698d"/>
+<text x="402" y="222" text-anchor="start" font-size="15" fill="#007970" font-weight="650">200M + SFT</text>
+<text x="718" y="222" text-anchor="end" font-size="15" fill="#233b50" font-weight="500">25/600   4.17%</text>
+<rect x="402" y="232" width="316.00" height="11" rx="4" fill="#e9eff4"/>
+<rect x="402" y="232" width="131.67" height="11" rx="4" fill="#007970"/>
+<text x="402" y="284" text-anchor="start" font-size="16" fill="#007061" font-weight="650">-3.00 percentage points</text>
+<rect x="748" y="85" width="348.00" height="222" rx="4" fill="#ffffff"/>
+<text x="764" y="113" text-anchor="start" font-size="18" fill="#122941" font-weight="650">All responses</text>
+<text x="764" y="135" text-anchor="start" font-size="13" fill="#4c6275" font-weight="400">Higher is better    ·    0–100% scale</text>
+<text x="764" y="166" text-anchor="start" font-size="15" fill="#52698d" font-weight="650">MQA v5</text>
+<text x="1080" y="166" text-anchor="end" font-size="15" fill="#233b50" font-weight="500">1,030/1,200   85.83%</text>
+<rect x="764" y="176" width="316.00" height="11" rx="4" fill="#e9eff4"/>
+<rect x="764" y="176" width="271.23" height="11" rx="4" fill="#52698d"/>
+<text x="764" y="222" text-anchor="start" font-size="15" fill="#007970" font-weight="650">200M + SFT</text>
+<text x="1080" y="222" text-anchor="end" font-size="15" fill="#233b50" font-weight="500">1,082/1,200   90.17%</text>
+<rect x="764" y="232" width="316.00" height="11" rx="4" fill="#e9eff4"/>
+<rect x="764" y="232" width="284.93" height="11" rx="4" fill="#007970"/>
+<text x="764" y="284" text-anchor="start" font-size="16" fill="#007061" font-weight="650">+4.33 percentage points</text>
+<text x="24" y="337" text-anchor="start" font-size="14" fill="#42596c" font-weight="400">Exact matches require every argument and an end token. False calls count actions on incomplete or unsupported requests.</text>
+</g></svg>
