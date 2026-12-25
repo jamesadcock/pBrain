@@ -2,6 +2,14 @@
 
 A local language-model experiment for turning short English requests into precise structured actions, clarification requests or refusals. Generated actions are never executed.
 
+## Try the model
+
+[**Download pBrain on Hugging Face**](https://huggingface.co/jamesadcock/pBrain) · [Run the CPU preview](hub/model_card.md#try-it-locally) · [Benchmark results](reports/mqa-instruction-v3b/comparison.md)
+
+The public release is **MQA Instruction v3b, seed 29**. It includes 40.4 MB of FP32 SafeTensors weights, the matching tokenizer and a standalone Python preview. You can try it without signing in or training a model.
+
+We chose this experimental checkpoint after comparing three seeds. It answered 550 of 600 synthetic requests exactly and proposed an unwanted action on 7 of 360 requests that required none. Review each proposal before acting on it.
+
 ## Start here
 
 Open `~/src/pBrain` as the project root. The Python package is [pBrain/](pBrain/). The measured project already includes its environment, data and checkpoints. For a fresh checkout, follow [the setup guide](LOCAL.md).
